@@ -1,0 +1,17 @@
+<resources>
+    <string-array name="roles">
+        <item>RH</item>
+        <item>Chef</item>
+        <item>Employé</item>
+    </string-array>
+    <string-array name="statuts">
+        <item>À faire</item>
+        <item>En cours</item>
+        <item>Terminée</item>
+    </string-array>
+    <string-array name="conge_statuts">
+        <item>En attente</item>
+        <item>Approuvé</item>
+        <item>Refusé</item>
+    </string-array>
+</resources>
